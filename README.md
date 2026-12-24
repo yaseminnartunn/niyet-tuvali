@@ -1,14 +1,14 @@
 # Niyet Tuvali
 
-**Türkçe niyetlerden kişisel, düzenlenebilir bir AI çalışma alanı.**
+**Türkçe istekleri kişisel, düzenlenebilir bir AI çalışma alanına dönüştüren projem.** ✨
 
-Niyet Tuvali, kullanıcının yazdığı isteği Gemini ile yapılandırılmış bir kutu tanımına dönüştürür. Kullanıcı öneriyi önizler, onaylar ve tuvalini kendi ihtiyaçlarına göre şekillendirir. İlk oturum boş bir tuvalle başlar.
+Niyet Tuvali’ni, kullanıcıların kendi çalışma alanlarını doğal bir dille oluşturabilmesi için geliştirdim. Gemini ile yazılan isteği yapılandırılmış bir kutu tanımına dönüştürüyorum. Kullanıcı öneriyi önizleyip onaylayarak boş tuvalini ihtiyaçlarına göre şekillendirebiliyor.
 
 | Canlı uygulama | Kaynak kod | Demo |
 | --- | --- | --- |
 | [Vercel'de aç](https://niyet-tuvali-gamma.vercel.app/) | [GitHub](https://github.com/yaseminnartunn/niyet-tuvali) | [YouTube videosu](https://youtu.be/P1aaZeBTDnw) |
 
-## Hızlı deneme
+## 🚀 Hızlı deneme
 
 1. Canlı uygulamayı aç ve yeni bir kullanıcı adıyla giriş yap.
 2. **Bugünkü görevler: Ders çalış, Kitap oku** isteğini yazıp **Oluştur** düğmesine bas.
@@ -17,7 +17,7 @@ Niyet Tuvali, kullanıcının yazdığı isteği Gemini ile yapılandırılmış
 5. Bir kutuyu başlığından sürükle, sağ alt köşesinden boyutlandır. Düzenleme düğmesiyle yeni bir istek yaz veya silme düğmesiyle kaldır.
 6. Sayfayı yenile ve kalan kutuların konumlarını kontrol et. Yeni bir öneride **Hayır** seçerek reddetmeyi dene.
 
-## Görsel kanıtlar
+## 🖼️ Ekran görüntüleri
 
 | İlk giriş | Kişiselleştirilmiş tuval |
 | --- | --- |
@@ -27,7 +27,9 @@ Niyet Tuvali, kullanıcının yazdığı isteği Gemini ile yapılandırılmış
 
 ![Kutu onay penceresi](screenshots/preview-gemini.jpg)
 
-## Ders ölçütleri
+## 🎯 Ders ölçütleri
+
+Hocamızın belirlediği ölçütleri uygulamada şu şekilde karşıladım.
 
 | Ölçüt | Uygulamadaki karşılığı |
 | --- | --- |
@@ -43,7 +45,7 @@ Niyet Tuvali, kullanıcının yazdığı isteği Gemini ile yapılandırılmış
 
 Yerel oturum parola doğrulaması yapmaz ve cihazlar arasında eşitleme sağlamaz. Aynı tarayıcıda aynı kullanıcı adıyla önceki tuval açılır.
 
-## Mimari ve teknolojiler
+## 🛠️ Mimari ve teknolojiler
 
 ```text
 Kullanıcı isteği
@@ -73,13 +75,13 @@ Tuval bileşenleri --> localStorage
 - **Veri** · Tarayıcıda localStorage, hava durumu için Open-Meteo
 - **Test** · Node.js test çalıştırıcısı, golden set ve kayıtlı görsel karşılaştırması
 
-Gemini bir kutu tanımı üretir. Uygulama tanımı doğrular ve kendi bileşenleriyle gösterir. Yerelde API anahtarı yoksa sınırlı bir yorumlayıcı örnek istekleri işleyebilir. Sıcaklığın sıfır olması yanıtların her çağrıda birebir aynı olacağını garanti etmez.
+Gemini’den bir kutu tanımı alıyorum. Uygulamada tanımı doğrulayıp hazırladığım bileşenlerle gösteriyorum. Yerelde API anahtarı olmadığında örnek istekler için sınırlı bir yorumlayıcı da ekledim. Sıcaklığın sıfır olması yanıtların her çağrıda birebir aynı olacağını garanti etmez.
 
 ### Tahmini sorgu maliyeti
 
 [Google'ın standart fiyat tablosuna](https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite) göre 1 milyon giriş tokenı 0,30 USD, düşünme tokenları dahil 1 milyon çıkış tokenı 2,50 USD'dir. Örnek olarak 1.000 giriş ve 300 toplam çıkış tokenı için maliyet yaklaşık **0,00105 USD** olur. Gerçek maliyet token sayısına, kullanım katmanına ve güncel fiyatlara bağlıdır.
 
-## Yerelde çalıştırma
+## 💻 Yerelde çalıştırma
 
 Node.js 20 veya üstü gerekir. Çalışma zamanında ek paket kurulumu gerekmez.
 
@@ -93,13 +95,13 @@ Gemini ile çalıştırmak için `.env.example` dosyasını `.env` olarak kopyal
 
 Vercel'de projeyi içe aktar, Framework Preset olarak **Other** seç ve Production ortamına `GEMINI_API_KEY` değişkenini ekle. `vercel.json` içindeki derleme komutu statik dosyaları `public/` dizinine hazırlar. `api/generate.js` sunucusuz işlevi sağlar. Değişkeni ekledikten sonra yeniden yayımla.
 
-## Testler ve sonuçlar
+## 🧪 Testler ve sonuçlar
 
 ```sh
 npm test
 ```
 
-Son yerel çalıştırmada **15 test geçti, 0 test başarısız oldu**.
+Son yerel çalıştırmada **15 test geçti, 0 test başarısız oldu**. Testleri `npm test` ile tekrar çalıştırabilirsin.
 
 | Kontrol | Kapsam |
 | --- | --- |
@@ -107,9 +109,9 @@ Son yerel çalıştırmada **15 test geçti, 0 test başarısız oldu**.
 | Tanım ve düzenleme | Geçersiz tanım, eksik tarih, görev ekleme ve geri sayım düzenleme |
 | Görsel karşılaştırma | `empty.jpg` ve `empty-check.jpg` dosyalarının birebir karşılaştırılması |
 
-Görsel testi kayıtlı iki dosyayı karşılaştırır. Tarayıcıyı otomatik açıp yeni ekran görüntüsü üretmez. Golden testleri yerel yorumlayıcıyı sınar. Canlı Gemini yanıtı ayrıca tarayıcıda not isteğiyle denendi.
+Görsel testinde kayıtlı iki dosyayı karşılaştırıyorum. Test tarayıcıyı otomatik açıp yeni ekran görüntüsü üretmiyor. Golden testlerinde yerel yorumlayıcıyı sınadım. Canlı Gemini yanıtını ayrıca tarayıcıda bir not isteğiyle denedim.
 
-## Dosya rehberi
+## 📁 Dosya rehberi
 
 | Dosya | Görev |
 | --- | --- |
@@ -121,6 +123,6 @@ Görsel testi kayıtlı iki dosyayı karşılaştırır. Tarayıcıyı otomatik 
 | `screenshots/` | Boş, dolu ve önizleme görüntüleri |
 | `DEMO.md` | Demo çekim akışı |
 
-## Demo videosu
+## 🎬 Demo videosu
 
 [Niyet Tuvali demo videosunu izle](https://youtu.be/P1aaZeBTDnw)
