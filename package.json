@@ -1,0 +1,13 @@
+{
+  "name": "niyet-tuvali",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --preserve-symlinks-main --preserve-symlinks server.mjs",
+    "test": "node --preserve-symlinks-main --preserve-symlinks model.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,111 @@
+[
+  {
+    "prompt": "Not: Haftalık hedeflerim",
+    "type": "note",
+    "widget": {
+      "type": "note",
+      "title": "Not: Haftalık hedeflerim",
+      "items": [
+        "Haftalık hedeflerim"
+      ],
+      "target": ""
+    }
+  },
+  {
+    "prompt": "Bugünkü görevler: Ders çalış, Kitap oku",
+    "type": "todo",
+    "widget": {
+      "type": "todo",
+      "title": "Bugünkü görevler: Ders çalış, Kitap oku",
+      "items": [
+        "Ders çalış",
+        "Kitap oku"
+      ],
+      "target": ""
+    }
+  },
+  {
+    "prompt": "2027-01-15 final geri sayımı koy",
+    "type": "countdown",
+    "widget": {
+      "type": "countdown",
+      "title": "2027-01-15 final geri sayımı",
+      "items": [],
+      "target": "2027-01-15"
+    }
+  },
+  {
+    "prompt": "Yerel saat koy",
+    "type": "clock",
+    "widget": {
+      "type": "clock",
+      "title": "Yerel saat",
+      "items": [],
+      "target": ""
+    }
+  },
+  {
+    "prompt": "İstanbul hava durumu koy",
+    "type": "weather",
+    "widget": {
+      "type": "weather",
+      "title": "İstanbul hava durumu",
+      "items": [],
+      "target": "İstanbul"
+    }
+  },
+  {
+    "prompt": "Link: https://example.com",
+    "type": "link",
+    "widget": {
+      "type": "link",
+      "title": "Link: https://example.com",
+      "items": [],
+      "target": "https://example.com"
+    }
+  },
+  {
+    "prompt": "Fikir: Proje taslağı",
+    "type": "note",
+    "widget": {
+      "type": "note",
+      "title": "Fikir: Proje taslağı",
+      "items": [
+        "Proje taslağı"
+      ],
+      "target": ""
+    }
+  },
+  {
+    "prompt": "Yapılacaklar listesi: Rapor yaz",
+    "type": "todo",
+    "widget": {
+      "type": "todo",
+      "title": "Yapılacaklar listesi: Rapor yaz",
+      "items": [
+        "Rapor yaz"
+      ],
+      "target": ""
+    }
+  },
+  {
+    "prompt": "2027-04-01 sınav geri sayımı",
+    "type": "countdown",
+    "widget": {
+      "type": "countdown",
+      "title": "2027-04-01 sınav geri sayımı",
+      "items": [],
+      "target": "2027-04-01"
+    }
+  },
+  {
+    "prompt": "Clock koy",
+    "type": "clock",
+    "widget": {
+      "type": "clock",
+      "title": "Clock",
+      "items": [],
+      "target": ""
+    }
+  }
+]
