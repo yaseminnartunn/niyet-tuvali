@@ -4,7 +4,7 @@ Türkçe isteklerden kişisel çalışma alanı oluşturan web uygulaması. İlk
 
 ## Bağlantılar
 
-- Canlı yayın: henüz yayımlanmadı.
+- Canlı yayın: https://niyet-tuvali-gamma.vercel.app
 - GitHub deposu: https://github.com/yaseminnartunn/niyet-tuvali
 - YouTube demo: henüz yüklenmedi.
 
@@ -58,4 +58,4 @@ Projeyi GitHub'a yükledikten sonra Vercel'de içe aktar. Framework olarak Other
 
 ## Teslim
 
-Demo akışı `DEMO.md` içindedir. Video, canlı yayın ve herkese açık depo henüz oluşturulmadı. Bağlantıları yayımladıktan sonra bu bölüme ekle.
+Demo akışı `DEMO.md` içindedir. Demo videosu henüz yüklenmedi. Video bağlantısını yayımladıktan sonra bu bölüme ekle.

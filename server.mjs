@@ -1,6 +1,6 @@
 import http from 'node:http';import {readFile} from 'node:fs/promises';import {extname,join} from 'node:path';import generate from './api/generate.js';
 try{process.loadEnvFile('.env')}catch{}
-const files=new Set(['index.html','style.css','app.js','model.js']);
+const files=new Set(['index.html','style.css','canvas-client.js','model.js']);
 http.createServer(async(req,res)=>{
  if(req.url.split('?')[0]==='/api/generate'){
  let body='';for await(const part of req){body+=part;if(body.length>10000){res.writeHead(413);res.end();return}}
